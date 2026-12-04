@@ -3,6 +3,9 @@
 Assignment Inspiration:
 https://docs.google.com/document/d/1-vusgdjf1kTKVBaJJrsP_D474w7sOj6OlM6lYdHjipI/edit?tab=t.0
 
+Assignment Video Demo:
+https://drive.google.com/file/d/1MVUOOxngVfgo6UxU6TR7WVCvP5HABdau/view?usp=sharing
+
 **Boids Airbending simulation*.**
  
 Wispy streams of wind drift across the screen. Raise a palm and they follow it, circle your hand and they swirl into a vortex, push your palms together and they compress into a spinning sphere of air. Pull your hands apart and the wind scatters. A wind sound rises and falls with the motion, so a fast gesture actually sounds like a gust.
